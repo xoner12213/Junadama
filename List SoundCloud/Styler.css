@@ -1,0 +1,142 @@
+body {
+    background-color: #ee78b9;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+}
+
+header {
+    text-align: center;
+    padding: 40px 0;
+    background-color: #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    font-family: 'Cormorant Garamond', serif; /* Tipo de letra elegante para el logo */
+    font-size: 3em;
+    color: #e5b2b2;
+    margin: 0;
+}
+
+main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+section {
+    margin: 50px 0;
+}
+
+h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.5em;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #555;
+}
+
+/* Estilo para la sección de videos */
+.video-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.video-container iframe {
+    width: 100%;
+    max-width: 500px;
+    border: 5px solid #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilo para los productos */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    justify-content: center;
+}
+
+.product {
+    text-align: center;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.product-image {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.product h3 {
+    margin-top: 15px;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.product-price {
+    font-size: 1.1em;
+    color: #e5b2b2;
+    font-weight: bold;
+}
+
+.add-to-cart {
+    display: inline-block;
+    background-color: #e5b2b2;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 50px;
+    margin-top: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.add-to-cart:hover {
+    background-color: #d89f9f;
+}
+
+/* Estilos para el pie de página */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #f7f7f7;
+    color: #999;
+    font-size: 0.8em;
+    margin-top: 50px;
+}
+
+p {
+    text-align: center;
+}
+
+#banner {
+    /* Muestra el contenedor como un Flexbox */
+    display: flex;
+    
+    /* Centra el contenido horizontalmente */
+    justify-content: center;
+}
+
+#banner img {
+    /* El resto de tus estilos para la imagen... */
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
